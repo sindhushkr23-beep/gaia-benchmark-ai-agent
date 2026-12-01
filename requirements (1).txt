@@ -1,0 +1,6 @@
+requests
+pandas
+openpyxl
+pypdf
+ddgs
+youtube-transcript-api
