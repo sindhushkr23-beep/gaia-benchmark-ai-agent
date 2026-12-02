@@ -357,7 +357,7 @@ def run_and_submit_all(profile: gr.OAuthProfile | None):
 
 
 with gr.Blocks() as demo:
-    gr.Markdown("# GAIA Agent - Final Assignment")
+    gr.Markdown("# GAIA Benchmark AI Agent")
     gr.Markdown("1. Log in  2. Click the button  3. Wait ~2 minutes")
     gr.LoginButton()
     btn = gr.Button("Run Evaluation & Submit All Answers")
