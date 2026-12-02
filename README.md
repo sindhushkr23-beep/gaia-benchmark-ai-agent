@@ -1,9 +1,22 @@
+---
+title: GAIA Benchmark AI Agent
+emoji: 📊
+colorFrom: gray
+colorTo: yellow
+sdk: gradio
+sdk_version: 6.32.0
+python_version: '3.12'
+app_file: app.py
+pinned: false
+hf_oauth: true
+---
+
 # GAIA Level 1 AI Evaluation Agent
 
 A multimodal Gradio-based AI evaluation agent built and deployed on Hugging Face Spaces using Python and the Gemini API (with AI-based code generation) as the final capstone project for the **Hugging Face AI Agents Course**.
 
 ## Live Demo
-- **Hugging Face Space:** https://huggingface.co/spaces/sindhushekar23/Final_Assignment_Template_V3
+- **Hugging Face Space:** [https://huggingface.co/spaces/sindhushekar23/Gaia-benchmark-agent](https://huggingface.co/spaces/sindhushekar23/Gaia-benchmark-agent)
 
 ## Benchmark Result
 - **Score:** **35% (7/20)** on the GAIA Level 1 validation benchmark subset (clearing the 30% passing threshold for course certification).
